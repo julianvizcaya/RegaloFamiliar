@@ -132,8 +132,8 @@ const participants = [
       {
         month: "Octubre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Noviembre",
@@ -636,8 +636,8 @@ const participants = [
       {
         month: "Octubre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Noviembre",
@@ -1646,8 +1646,8 @@ const participants = [
       {
         month: "Octubre",
         fee: 250000,
-        paid: 100000,
-        status: "Próximo",
+        paid: 250000,
+        status: "Pagado",
       },
       {
         month: "Noviembre",
