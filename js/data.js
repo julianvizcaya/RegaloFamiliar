@@ -474,8 +474,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagada",
       },
       {
         month: "Diciembre",
@@ -558,8 +558,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -979,8 +979,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -1232,8 +1232,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -1400,8 +1400,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 125000,
-        paid: 0,
-        status: "Próximo",
+        paid: 125000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -1484,8 +1484,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 125000,
-        paid: 0,
-        status: "Próximo",
+        paid: 125000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
