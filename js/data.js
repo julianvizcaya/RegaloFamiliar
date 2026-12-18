@@ -228,8 +228,8 @@ const participants = [
       {
         month: "Diciembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -475,7 +475,7 @@ const participants = [
         month: "Noviembre",
         fee: 150000,
         paid: 150000,
-        status: "Pagada",
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -732,8 +732,8 @@ const participants = [
       {
         month: "Diciembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -759,7 +759,7 @@ const participants = [
   {
     name: "Marinita",
     birthday: "14 Mayo / 2027",
-    status: "Al día",
+    status: "Pendiente",
     goal: 1500000,
     monthlyFee: 125000,
     initialPercentPaid: true,
@@ -1069,8 +1069,8 @@ const participants = [
       {
         month: "Diciembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -1147,8 +1147,8 @@ const participants = [
       {
         month: "Noviembre",
         fee: 150000,
-        paid: 0,
-        status: "Próximo",
+        paid: 150000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
@@ -1322,8 +1322,8 @@ const participants = [
       {
         month: "Diciembre",
         fee: 250000,
-        paid: 0,
-        status: "Próximo",
+        paid: 250000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -1600,7 +1600,7 @@ const participants = [
   {
     name: "Valery",
     birthday: "11 Julio / 2026",
-    status: "Pendiente",
+    status: "Al día",
     goal: 3000000,
     monthlyFee: 250000,
     initialPercentPaid: true,
@@ -1652,14 +1652,14 @@ const participants = [
       {
         month: "Noviembre",
         fee: 250000,
-        paid: 0,
-        status: "Próximo",
+        paid: 250000,
+        status: "Pagado",
       },
       {
         month: "Diciembre",
         fee: 250000,
-        paid: 0,
-        status: "Próximo",
+        paid: 250000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -1742,8 +1742,8 @@ const participants = [
       {
         month: "Diciembre",
         fee: 250000,
-        paid: 0,
-        status: "Próximo",
+        paid: 250000,
+        status: "Pagado",
       },
       {
         month: "Enero",
@@ -1836,11 +1836,11 @@ const deliveredGifts = [
     amount: 3000000,
   },
 
-  /*{
+  {
     name: "Fabian",
     date: "18 Diciembre / 2026",
     amount: 1500000,
-  },*/
+  },
 
   /*{
     name: "Yaz",
