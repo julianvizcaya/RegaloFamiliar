@@ -306,14 +306,14 @@ const participants = [
       {
         month: "Noviembre",
         fee: 125000,
-        paid: 0,
-        status: "Próximo",
+        paid: 61000,
+        status: "Abonado",
       },
       {
         month: "Diciembre",
         fee: 125000,
-        paid: 0,
-        status: "Próximo",
+        paid: 61000,
+        status: "Abonado",
       },
       {
         month: "Enero",
